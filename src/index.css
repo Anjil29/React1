@@ -1,0 +1,51 @@
+body{
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.app{
+  background-color: yellow;
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  margin:20px;
+  border: 1px solid black;
+  border-radius: 10px;
+  color: green;
+}
+.items{
+
+  background-color: aqua;
+  width: 350px;
+  margin:10px;
+  border-radius: 10px;
+  border:1px solid black;
+  display: flex;
+  justify-content: space-between;
+  padding:10px;
+
+}
+.item{
+
+  color: Red;
+  font-size: 30px;
+  font-weight: 800;
+
+}
+.itemdate{
+
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  padding:4px;
+  border-radius:5px;
+  
+}
